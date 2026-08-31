@@ -30,3 +30,12 @@
 Наиболее поддерживаемый клиент под Android: [Conversations](https://conversations.im/). Бесплатная версия доступна из [F-Droid](https://f-droid.org) репозиториев.
 
 Для iOS (отзывы о нём разнятся): [Monal](https://monal-im.org/)
+
+
+## Mastodon
+
+Основанная на [ActivityPub](https://activitypub.rocks/) федеративная
+платформа, сервис для микроблогинга. Есть [список
+серверов](https://joinmastodon.org/servers). Обычно используется через
+веб интерфейс, но есть и клиенты, такие как
+[Tusky](https://tusky.app/) под Android.
