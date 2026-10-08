@@ -26,11 +26,18 @@
 
 - "Settings", "User visibility" - "Limited", "Hide activity from profile page".
 
-При использовании Git, бывает полезно завести отдельного системного пользователя, или устанавливать имя и почтовый адрес для отдельных репозиториев:
+При использовании Git, бывает полезно завести отдельного системного пользователя, или устанавливать имя и почтовый адрес для отдельных репозиториев, и завести отдельный ключ для них:
 
 ```
 git config set user.name foo
 git config set user.email foo@example.com
+
+# Generate and set a dedicated SSH key
+ssh-keygen -f ~/.ssh/id_ed25519_foo -C foo@example.com
+git config --local core.sshCommand "/usr/bin/ssh -o IdentitiesOnly=yes -i /home/me/.ssh/id_ed25519_foo"
+
+# To clone a new repository, use:
+git clone -c core.sshCommand="/usr/bin/ssh -i /home/me/.ssh/id_ed25519_foo" git@github.com:foo/bar.git
 ```
 
 На LibraryThing:
